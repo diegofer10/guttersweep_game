@@ -427,7 +427,7 @@ function duelStep(dt){const D=S.D;
  if(D.st==='count'){D.ct-=dt;if(D.ct<=0){if(D.c>0){say(''+D.c,600);tone(440,.12,'square',440,.05);D.c--;D.ct=.75}else{D.st='go';say('Jump! Jump! Jump!',1200);tone(880,.3,'square',880,.05)}}}
  else if(D.st==='go'){D.t-=dt;hopper(D.a,.70*Math.sqrt(79/S.p.fuerza),dt,true);hopper(D.b,.45*79/JHON.poder*D.jr,dt,false);$('dt').textContent=Math.max(0,Math.ceil(D.t));
   if(D.t<=0){D.win=D.a.pts>=D.b.pts;D.st='end';D.t=0;D.w=1.1;D.a.air=D.b.air=false;D.a.u=D.b.u=0;say("Time's up!",900);tone(700,.4,'square',350,.05)}}
- else if(D.st==='end'&&(D.w-=dt)<=0){D.st=D.win?'won':'lost';$('wy').textContent=S.p.name;$('wl').textContent=D.a.pts;$('wa').textContent=D.b.pts;$('say').textContent=D.win?'Mamma mia!!! Next time!!!':JHON.frase;$('say').style.color='';$('say').classList.add('on');S.said=1;
+ else if(D.st==='end'&&(D.w-=dt)<=0){D.st=D.win?'won':'lost';$('wy').textContent=S.p.name;$('wl').textContent=D.a.pts;$('wa').textContent=D.b.pts;$('say').textContent=D.win?'Mamma mia... that\'s it for today!':JHON.frase;$('say').style.color='';$('say').classList.add('on');S.said=1;
   if(D.win){S.leaves+=D.a.pts;S.animo=Math.min(100,S.animo+S.r.hit);best=Math.max(best,S.leaves);try{localStorage.setItem('guter-record',best)}catch(e){}$('wt').textContent='You beat Big John! Level '+S.level+' complete';$('next').textContent='Next level';[523,659,784,1047].forEach((f,i)=>setTimeout(()=>tone(f,.2),i*120))}
   else{$('wt').textContent='Big John wins this one';$('next').textContent='Rematch';tone(300,.5,'sawtooth',90,.08)}
   state('win');$('next').focus()}}
