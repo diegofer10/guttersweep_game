@@ -1,4 +1,4 @@
-# GutterSweep
+# GS
 
 The cleanest gutters in the city. A rooftop runner game that plays in the browser.
 
@@ -19,4 +19,4 @@ At the end of each level, beat Big John in the leaf battle: press Up or tap as f
 
 ## Change the game
 
-Everything is in `index.html`. Look for `PLAYERS`, `CITIES`, `JHON` and `rules` near the start of the script. Set `abierta:true` on a city to unlock it.
+Everything is in `index.html`. Look for `PLAYERS`, `CITIES`, `JHON`, `VICE` and `rules` near the start of the script. Set `abierta:true` on a city to unlock it.
