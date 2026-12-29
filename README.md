@@ -10,9 +10,9 @@ Open `index.html` in any modern browser. You need an internet connection, becaus
 
 | Action | Keyboard | Phone |
 |---|---|---|
-| Switch gutters | Left / Right | Swipe left / right |
-| Jump (twice for a double jump) | Up or Space | Swipe up |
-| Duck and run faster | Down | Swipe down |
+| Switch gutters | Left / Right | Arrow buttons, or swipe left / right |
+| Jump (twice for a double jump) | Up or Space | Jump button, or swipe up |
+| Duck and run faster | Down | Hold the Duck button, or swipe down |
 | Pause | P or Esc | Pause button |
 
 At the end of each level, beat Big John in the leaf battle: press Up or tap as fast as you can.
