@@ -17,6 +17,8 @@ Open `index.html` in any modern browser. You need an internet connection, becaus
 
 At the end of each level, beat Big John in the leaf battle: press Up or tap as fast as you can.
 
+In Prospect you also climb tall buildings and come back down. Grab the harness and the rope before each descent: both make it safe, the harness alone saves your lives, and with neither you must dodge everything. The level ends with Vice's challenge: move sideways or jump to avoid what he throws.
+
 ## Change the game
 
-Everything is in `index.html`. Look for `PLAYERS`, `CITIES`, `JHON`, `VICE` and `rules` near the start of the script. Set `abierta:true` on a city to unlock it.
+Everything is in `index.html`. Look for `PLAYERS`, `CITIES`, `JHON`, `VICE`, `EQUIPO`, `RETO` and `rules` near the start of the script. Set `abierta:true` on a city to unlock it.
