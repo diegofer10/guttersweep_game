@@ -17,7 +17,7 @@ Open `index.html` in any modern browser. You need an internet connection, becaus
 
 At the end of each level, beat Big John in the leaf battle: press Up or tap as fast as you can.
 
-In Prospect you also climb tall buildings and come back down. Grab the harness and the rope before each descent: both make it safe, the harness alone saves your lives, and with neither you must dodge everything. The level ends with Vice's challenge: move sideways or jump to avoid what he throws.
+In Prospect you also climb tall buildings and come back down. Grab the harness and the rope before each climb and descent: both make it safe, with only one you slip twice and climb on the third try, and with neither you fall and lose a life. The level ends with Vince's challenge: move sideways or jump to avoid what he throws.
 
 ## Change the game
 
